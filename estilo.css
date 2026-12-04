@@ -1,0 +1,27 @@
+body {
+    background-color: #f8f5f0;
+    color: #33251d;
+}
+
+.navbar {
+    background-color: #f8f5f0 !important;
+}
+
+.navbar-brand {
+    color: #6f4e37;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+h1, h2, h3 {
+    color: #6f4e37;
+}
+
+footer {
+    background-color: #33251d;
+    color: white;
+}
